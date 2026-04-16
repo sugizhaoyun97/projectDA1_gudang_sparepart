@@ -1,0 +1,101 @@
+ID_Sparepart,Nama_Sparepart,Kategori_Alat,Stok,Harga,Lokasi_Gudang,Tanggal,Nilai_Inventory
+SP001,Filter Oli,Dump truck,80,3490862,Gudang A,01:03.7,279268960
+SP002,Hydraulic Pump,Loader,64,695171,Gudang A,01:03.7,44490944
+SP003,Fuel Pump,Excavator,85,3526491,Gudang B,01:03.7,299751735
+SP004,Hydraulic Pump,Dump truck,53,1924207,Gudang A,01:03.7,101982971
+SP005,Fuel Pump,Trailer,4,2204977,Gudang B,01:03.7,8819908
+SP006,Hydraulic Pump,Loader,66,4919951,Gudang B,01:03.7,324716766
+SP007,Brake Pad,Bulldozer,48,3305728,Gudang C,01:03.7,158674944
+SP008,Radiator,Dump truck,30,1599477,Gudang C,01:03.7,47984310
+SP009,Radiator,Trailer,3,3302544,Gudang A,01:03.7,9907632
+SP010,Fuel Pump,Excavator,80,3013783,Gudang A,01:03.7,241102640
+SP011,Gearbox,Loader,2,3984833,Gudang A,01:03.7,7969666
+SP012,Brake Pad,Dump truck,74,2349154,Gudang B,01:03.7,173837396
+SP013,Gearbox,Excavator,15,2396688,Gudang C,01:03.7,35950320
+SP014,Brake Pad,Loader,71,564801,Gudang A,01:03.7,40100871
+SP015,Brake Pad,Bulldozer,83,2959388,Gudang A,01:03.7,245629204
+SP016,Gearbox,Trailer,62,2926361,Gudang A,01:03.7,181434382
+SP017,Filter Oli,Dump truck,43,1882150,Gudang C,01:03.7,80932450
+SP018,Fuel Pump,Trailer,13,4968419,Gudang A,01:03.7,64589447
+SP019,Radiator,Dump truck,8,4224440,Gudang A,01:03.7,33795520
+SP020,Radiator,Dump truck,66,1599134,Gudang B,01:03.7,105542844
+SP021,Engine Oil,Bulldozer,6,3244314,Gudang B,01:03.7,19465884
+SP022,Hydraulic Pump,Trailer,50,3881398,Gudang B,01:03.7,194069900
+SP023,Filter Oli,Bulldozer,54,2356564,Gudang A,01:03.7,127254456
+SP024,Gearbox,Dump truck,27,2349129,Gudang B,01:03.7,63426483
+SP025,Filter Oli,Excavator,5,4030271,Gudang A,01:03.7,20151355
+SP026,Gearbox,Loader,72,614685,Gudang B,01:03.7,44257320
+SP027,Bearing,Trailer,16,1204591,Gudang A,01:03.7,19273456
+SP028,Gearbox,Dump truck,42,513404,Gudang C,01:03.7,21562968
+SP029,Hydraulic Pump,Dump truck,86,1283690,Gudang B,01:03.7,110397340
+SP030,Engine Oil,Trailer,66,3046408,Gudang C,01:03.7,201062928
+SP031,Seal kit,Trailer,97,3275453,Gudang B,01:03.7,317718941
+SP032,Hydraulic Pump,Bulldozer,92,2425443,Gudang C,01:03.7,223140756
+SP033,Hydraulic Pump,Trailer,50,4628347,Gudang A,01:03.7,231417350
+SP034,Hydraulic Pump,Excavator,38,4645110,Gudang C,01:03.7,176514180
+SP035,Filter Oli,Excavator,57,1667246,Gudang C,01:03.7,95033022
+SP036,Fuel Pump,Dump truck,69,1321252,Gudang B,01:03.7,91166388
+SP037,Gearbox,Bulldozer,82,3064419,Gudang A,01:03.7,251282358
+SP038,Radiator,Loader,71,1021042,Gudang B,01:03.7,72493982
+SP039,Bearing,Loader,54,2831807,Gudang A,01:03.7,152917578
+SP040,Ban,Loader,92,4152436,Gudang B,01:03.7,382024112
+SP041,Hydraulic Pump,Bulldozer,59,3875358,Gudang A,01:03.7,228646122
+SP042,Engine Oil,Trailer,58,882223,Gudang C,01:03.7,51168934
+SP043,Engine Oil,Bulldozer,19,964482,Gudang B,01:03.7,18325158
+SP044,Hydraulic Pump,Dump truck,88,3485501,Gudang B,01:03.7,306724088
+SP045,Fuel Pump,Loader,77,560662,Gudang C,01:03.7,43170974
+SP046,Hydraulic Pump,Bulldozer,12,2672288,Gudang A,01:03.7,32067456
+SP047,Fuel Pump,Loader,17,777810,Gudang C,01:03.7,13222770
+SP048,Seal kit,Trailer,81,1892638,Gudang A,01:03.7,153303678
+SP049,Hydraulic Pump,Trailer,81,3623670,Gudang A,01:03.7,293517270
+SP050,Radiator,Bulldozer,45,3692548,Gudang B,01:03.7,166164660
+SP051,Hydraulic Pump,Loader,95,1086381,Gudang C,01:03.7,103206195
+SP052,Filter Oli,Loader,73,2427161,Gudang B,01:03.7,177182753
+SP053,Gearbox,Dump truck,97,1718334,Gudang B,01:03.7,166678398
+SP054,Engine Oil,Loader,71,3459237,Gudang B,01:03.7,245605827
+SP055,Brake Pad,Bulldozer,33,4365264,Gudang A,01:03.7,144053712
+SP056,Engine Oil,Excavator,72,4190730,Gudang C,01:03.7,301732560
+SP057,Hydraulic Pump,Trailer,49,1478816,Gudang C,01:03.7,72461984
+SP058,Brake Pad,Dump truck,42,1319548,Gudang B,01:03.7,55421016
+SP059,Radiator,Loader,4,4430763,Gudang C,01:03.7,17723052
+SP060,Radiator,Trailer,46,1866845,Gudang C,01:03.7,85874870
+SP061,Filter Oli,Trailer,43,4838805,Gudang C,01:03.7,208068615
+SP062,Gearbox,Trailer,20,2880669,Gudang A,01:03.7,57613380
+SP063,Ban,Loader,73,4834691,Gudang B,01:03.7,352932443
+SP064,Ban,Dump truck,83,1027488,Gudang C,01:03.7,85281504
+SP065,Engine Oil,Excavator,87,1653927,Gudang C,01:03.7,143891649
+SP066,Brake Pad,Trailer,100,4409908,Gudang B,01:03.7,440990800
+SP067,Seal kit,Bulldozer,31,1643069,Gudang C,01:03.7,50935139
+SP068,Radiator,Loader,27,4320116,Gudang B,01:03.7,116643132
+SP069,Radiator,Excavator,21,3810037,Gudang A,01:03.7,80010777
+SP070,Fuel Pump,Loader,93,701111,Gudang B,01:03.7,65203323
+SP071,Filter Oli,Trailer,89,3086425,Gudang A,01:03.7,274691825
+SP072,Brake Pad,Loader,92,2402566,Gudang B,01:03.7,221036072
+SP073,Radiator,Loader,64,1273927,Gudang C,01:03.7,81531328
+SP074,Bearing,Dump truck,54,1267487,Gudang C,01:03.7,68444298
+SP075,Bearing,Bulldozer,75,2321644,Gudang B,01:03.7,174123300
+SP076,Ban,Excavator,43,539880,Gudang A,01:03.7,23214840
+SP077,Hydraulic Pump,Dump truck,53,903659,Gudang A,01:03.7,47893927
+SP078,Hydraulic Pump,Trailer,58,2585486,Gudang B,01:03.7,149958188
+SP079,Bearing,Bulldozer,21,3797098,Gudang C,01:03.7,79739058
+SP080,Bearing,Bulldozer,9,3089361,Gudang C,01:03.7,27804249
+SP081,Fuel Pump,Loader,95,615465,Gudang A,01:03.7,58469175
+SP082,Filter Oli,Bulldozer,85,4774025,Gudang C,01:03.7,405792125
+SP083,Radiator,Excavator,66,2092446,Gudang B,01:03.7,138101436
+SP084,Brake Pad,Excavator,34,3224473,Gudang B,01:03.7,109632082
+SP085,Ban,Excavator,65,3185815,Gudang C,01:03.7,207077975
+SP086,Brake Pad,Dump truck,93,3530005,Gudang B,01:03.7,328290465
+SP087,Ban,Bulldozer,31,848279,Gudang B,01:03.7,26296649
+SP088,Brake Pad,Bulldozer,13,710593,Gudang C,01:03.7,9237709
+SP089,Filter Oli,Trailer,57,3917095,Gudang C,01:03.7,223274415
+SP090,Brake Pad,Dump truck,51,3484094,Gudang C,01:03.7,177688794
+SP091,Seal kit,Excavator,41,4183249,Gudang B,01:03.7,171513209
+SP092,Filter Oli,Trailer,31,4481922,Gudang A,01:03.7,138939582
+SP093,Fuel Pump,Bulldozer,96,1105575,Gudang B,01:03.7,106135200
+SP094,Fuel Pump,Dump truck,27,3855813,Gudang C,01:03.7,104106951
+SP095,Radiator,Bulldozer,48,4040539,Gudang A,01:03.7,193945872
+SP096,Ban,Excavator,17,4039146,Gudang A,01:03.7,68665482
+SP097,Radiator,Excavator,26,1686545,Gudang B,01:03.7,43850170
+SP098,Filter Oli,Dump truck,21,4244508,Gudang C,01:03.7,89134668
+SP099,Ban,Dump truck,98,3812342,Gudang B,01:03.7,373609516
+SP100,Engine Oil,Dump truck,17,2797131,Gudang C,01:03.7,47551227

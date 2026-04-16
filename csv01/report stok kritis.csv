@@ -1,0 +1,9 @@
+ID_Sparepart,Nama_Sparepart,Kategori_Alat,Stok,Harga,Lokasi_Gudang,Tanggal,Nilai_Inventory
+SP005,Fuel Pump,Trailer,4,2204977,Gudang B,01:03.7,8819908
+SP009,Radiator,Trailer,3,3302544,Gudang A,01:03.7,9907632
+SP011,Gearbox,Loader,2,3984833,Gudang A,01:03.7,7969666
+SP019,Radiator,Dump truck,8,4224440,Gudang A,01:03.7,33795520
+SP021,Engine Oil,Bulldozer,6,3244314,Gudang B,01:03.7,19465884
+SP025,Filter Oli,Excavator,5,4030271,Gudang A,01:03.7,20151355
+SP059,Radiator,Loader,4,4430763,Gudang C,01:03.7,17723052
+SP080,Bearing,Bulldozer,9,3089361,Gudang C,01:03.7,27804249
